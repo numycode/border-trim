@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "border-trim",
+  "version": "${version}",
+  "name": "Border Trim",
+  "description": "Ignores chunks past the world border on servers, so neither the game nor Distant Horizons draws or saves them.",
+  "environment": "client",
+  "mixins": ["border-trim.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4",
+    "java": ">=25"
+  }
+}
